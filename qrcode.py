@@ -1,8 +1,8 @@
 import wifi_qrcode_generator.generator
 from PIL import Image
 
-ssid = "Human"
-password = "571057KZz!"
+ssid = "name your wifi"
+password = "password"
 security = "WPA"
 
 from wifi_qrcode_generator.generator import wifi_qrcode
